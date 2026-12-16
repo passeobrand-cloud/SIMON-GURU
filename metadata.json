@@ -1,0 +1,6 @@
+{
+  "name": "Simon Guru SMK Tarbiyatul Islam NWDI Wanasaba",
+  "description": "Sistem Informasi Monitoring Kinerja Guru, Penilaian Tupoksi Dapodik, Absensi Siswa, dan Jadwal Pelajaran SMK Tarbiyatul Islam NWDI Wanasaba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
